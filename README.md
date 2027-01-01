@@ -1,19 +1,7 @@
-<!-- ======================= ANIMATED HEADER ======================= -->
-<a href="https://github.com/Abrarbut">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7A5CFF,100:FF4D8F&height=220&section=header&text=Abrar%20Butt&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Web%20and%20Systems%20%E2%80%A2%20CS%20%40%20NUST&descAlignY=58&descSize=18" />
+<!-- ======================= ANIMATED HERO ======================= -->
+<a href="https://portfolio-alpha-blue-20.vercel.app/">
+  <img width="100%" src="./assets/hero.svg" alt="Abrar Butt, Full-Stack Developer. Animated character in two styles: cyber and outlaw." />
 </a>
-
-<!-- ======================= TYPING ANIMATION ======================= -->
-<p align="center">
-  <a href="https://github.com/Abrarbut">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%7C+MERN+%2B+PostgreSQL;Building+Scalable%2C+Production-Grade+Systems;AI+%26+Optimization+Enthusiast;Cybersecurity+Intern+%40+NUST;Code.+Optimize.+Scale.+Repeat." />
-  </a>
-</p>
-
-<!-- ======================= HERO / AVATAR ======================= -->
-<p align="center">
-  <img src="https://github.com/Abrarbut.png" width="170" style="border-radius:50%" alt="Abrar Butt" />
-</p>
 
 <!-- ======================= BADGES ======================= -->
 <p align="center">
@@ -26,6 +14,7 @@
   <a href="https://linkedin.com/in/abrar-butt-bb761639a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://leetcode.com/u/Abrarbutt/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
   <a href="https://portfolio-alpha-blue-20.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.instagram.com/abr_arbutt/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="mailto:abrarbuttmi7@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -39,7 +28,6 @@ education:   BS Computer Science @ NUST, Islamabad  (Expected 2027)
 experience:  Cybersecurity Intern @ Cybersecurity Zone, NUST
 focus:       Scalable systems, clean APIs, AI & optimization
 currently:   Docker • CI/CD • Cloud (AWS/GCP) • Advanced System Design
-mindset:     "Own a feature end-to-end — from commit to production."
 ```
 
 - &#128640; I build **end-to-end products** — schema design → REST API → polished React UI.
@@ -66,6 +54,15 @@ mindset:     "Own a feature end-to-end — from commit to production."
   <img src="https://img.shields.io/badge/CI%2FCD-0f2027?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Minimax%20%2B%20Alpha--Beta-0f2027?style=for-the-badge" />
 </p>
+
+<!-- ======================= SKILL DASH ======================= -->
+## &#127918; Skill Dash
+
+<a href="https://portfolio-alpha-blue-20.vercel.app/#skills">
+  <img width="100%" src="./assets/skill-dash.svg" alt="A cube jumping over my skills: React, Next.js, Node.js, Express, TypeScript, PostgreSQL, Drizzle, MongoDB, Python, RISC-V, Docker, Linux" />
+</a>
+
+<p align="center">My skills are the hurdles. <a href="https://portfolio-alpha-blue-20.vercel.app/#skills"><b>Play the real game on my portfolio</b></a></p>
 
 <!-- ======================= FEATURED PROJECTS ======================= -->
 ## &#128640; Featured Projects
@@ -116,6 +113,14 @@ Front-end movie ticket booking site for an HCI course, with seat selection and d
 `HTML` `CSS` `JavaScript` `jQuery`
 
 </td>
+<td width="50%" valign="top">
+
+### [Animated Portfolio](https://github.com/Abrarbut/portfolio)
+My site, with a hand-coded animated character, two themed scenes and a playable Skill Dash game. [Open it](https://portfolio-alpha-blue-20.vercel.app/)
+
+`React` `Vite` `Canvas` `SVG`
+
+</td>
 </tr>
 </table>
 
@@ -159,17 +164,6 @@ Front-end movie ticket booking site for an HCI course, with seat selection and d
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
   <img src="https://img.shields.io/badge/System%20Design-FF6F00?style=for-the-badge" />
-</p>
-
-<!-- ======================= CONNECT ======================= -->
-## &#129309; Connect With Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/abrar-butt-bb761639a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/Abrarbut"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/Abrarbutt/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="https://www.instagram.com/abr_arbutt/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="mailto:abrarbuttmi7@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 <!-- ======================= FOOTER ======================= -->
