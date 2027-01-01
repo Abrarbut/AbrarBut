@@ -116,7 +116,7 @@ Front-end movie ticket booking site for an HCI course, with seat selection and d
 <td width="50%" valign="top">
 
 ### [Animated Portfolio](https://github.com/Abrarbut/portfolio)
-My site, with a hand-coded animated character, two themed scenes and a playable Skill Dash game. [Open it](https://portfolio-alpha-blue-20.vercel.app/)
+My site, with an animated hero, 3D project cards and a playable Skill Dash game. [Open it](https://portfolio-alpha-blue-20.vercel.app/)
 
 `React` `Vite` `Canvas` `SVG`
 
