@@ -1,170 +1,72 @@
-<!-- ======================= ANIMATED HERO ======================= -->
-<a href="https://portfolio-alpha-blue-20.vercel.app/">
-  <img width="100%" src="./assets/hero.svg" alt="Abrar Butt, Full-Stack Developer. Animated character in two styles: cyber and outlaw." />
-</a>
+<a href="https://portfolio-alpha-blue-20.vercel.app/"><img width="100%" src="./assets/hero.svg" alt="Abrar Butt, Full-Stack Developer" /></a>
 
-<!-- ======================= BADGES ======================= -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Abrarbut&label=Profile%20Views&color=00F7FF&style=for-the-badge" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/Abrarbut?label=Followers&style=for-the-badge&color=7A5CFF" alt="followers" />
-  <img src="https://img.shields.io/badge/Open%20to-Work%20%26%20Collab-success?style=for-the-badge" alt="open to work" />
+  <a href="https://portfolio-alpha-blue-20.vercel.app/"><img height="38" src="./assets/link-portfolio.svg" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/abrar-butt-bb761639a"><img height="38" src="./assets/link-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/Abrarbutt/"><img height="38" src="./assets/link-leetcode.svg" alt="LeetCode" /></a>
+  <a href="https://www.instagram.com/abr_arbutt/"><img height="38" src="./assets/link-instagram.svg" alt="Instagram" /></a>
+  <a href="mailto:abrarbuttmi7@gmail.com"><img height="38" src="./assets/link-email.svg" alt="Email" /></a>
 </p>
 
+<h3 align="center">About me</h3>
+
 <p align="center">
-  <a href="https://linkedin.com/in/abrar-butt-bb761639a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://leetcode.com/u/Abrarbutt/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="https://portfolio-alpha-blue-20.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.instagram.com/abr_arbutt/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="mailto:abrarbuttmi7@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  I build <b>end-to-end products</b>, from database schema to REST API to polished React UI.<br/>
+  I study Computer Science at <b>NUST, Islamabad</b> (class of 2027) and interned in cybersecurity at Cybersecurity Zone, NUST.<br/>
+  I enjoy AI and optimization, such as search algorithms, pruning and performance tuning.<br/>
+  Currently learning Docker, CI/CD, cloud and system design.
 </p>
 
-<!-- ======================= ABOUT ======================= -->
-## &#128075; About Me
+<p align="center"><b>Open to internships, freelance work and open-source collaboration.</b></p>
 
-```yaml
-name:        Abrar Butt
-role:        Full-Stack Developer  (MERN • Next.js • PostgreSQL)
-education:   BS Computer Science @ NUST, Islamabad  (Expected 2027)
-experience:  Cybersecurity Intern @ Cybersecurity Zone, NUST
-focus:       Scalable systems, clean APIs, AI & optimization
-currently:   Docker • CI/CD • Cloud (AWS/GCP) • Advanced System Design
-```
+<br/>
 
-- &#128640; I build **end-to-end products** — schema design → REST API → polished React UI.
-- &#129504; I enjoy **AI & optimization** — search algorithms, pruning, and performance tuning.
-- &#128274; Grounded in **secure software design** from hands-on cybersecurity work.
-- &#129309; Open to **internships, freelance, and open-source collaboration**.
-
-<br clear="both" />
-
-<!-- ======================= TECH STACK ======================= -->
-## &#128736;&#65039; Tech Stack
+<h3 align="center">Tools I use</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,typescript,javascript,tailwind,html,css&theme=dark" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,python,cpp,c,git,github,docker,linux,vercel&theme=dark" />
+  <a href="#tools-i-use"><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,typescript,javascript,tailwind,html,css,postgres,mongodb,mysql,python,cpp,c,git,github,docker,linux,vercel&theme=dark&perline=10" alt="React, Next.js, Node.js, Express, TypeScript, JavaScript, Tailwind, HTML, CSS, PostgreSQL, MongoDB, MySQL, Python, C++, C, Git, GitHub, Docker, Linux, Vercel" /></a>
 </p>
 
+<p align="center">Also REST APIs, role-based auth, Drizzle ORM, TanStack Query, CI/CD and Minimax with Alpha-Beta pruning</p>
+
+<br/>
+
+<h3 align="center">Projects</h3>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/REST%20APIs-0f2027?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RBAC%20%26%20Auth-0f2027?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Drizzle%20ORM-0f2027?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/TanStack%20Query-0f2027?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CI%2FCD-0f2027?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Minimax%20%2B%20Alpha--Beta-0f2027?style=for-the-badge" />
+  <a href="https://github.com/Abrarbut/Smart-Clinic"><img width="338" src="./assets/card-smartclinic.svg" alt="SmartClinic: Clinic portal for patients, doctors, receptionists and admins, with doctor search and appointment booking." /></a>
+  <a href="https://github.com/Abrarbut/Nexora"><img width="338" src="./assets/card-nexora.svg" alt="Nexora: Multi-vendor marketplace with vendor applications, orders, reviews and Stripe checkout." /></a>
+  <a href="https://github.com/Abrarbut/vaultx"><img width="338" src="./assets/card-vaultx.svg" alt="VaultX: Private space for documents, cards and notes. Passwords and secrets are stored encrypted." /></a>
+  <a href="https://github.com/Abrarbut/Smart-Power-Load-Controller"><img width="338" src="./assets/card-power.svg" alt="Power Controller: RISC-V assembly that reads a load value from switches and signals safe, alarm or shutdown." /></a>
+  <a href="https://github.com/Abrarbut/netmirror"><img width="338" src="./assets/card-netmirror.svg" alt="Netmirror: Movie ticket booking site for an HCI course, with seat selection and dark and light modes." /></a>
+  <a href="https://github.com/Abrarbut/portfolio"><img width="338" src="./assets/card-portfolio.svg" alt="Animated Portfolio: My site, with an animated hero, 3D project cards and a playable Skill Dash game." /></a>
 </p>
 
-<!-- ======================= SKILL DASH ======================= -->
-## &#127918; Skill Dash
+<p align="center"><i>Also exploring an AI chess engine in Python and C++/SDL game engine experiments</i></p>
 
-<a href="https://portfolio-alpha-blue-20.vercel.app/#skills">
-  <img width="100%" src="./assets/skill-dash.svg" alt="A cube jumping over my skills: React, Next.js, Node.js, Express, TypeScript, PostgreSQL, Drizzle, MongoDB, Python, RISC-V, Docker, Linux" />
-</a>
+<br/>
 
-<p align="center">My skills are the hurdles. <a href="https://portfolio-alpha-blue-20.vercel.app/#skills"><b>Play the real game on my portfolio</b></a></p>
+<h3 align="center">Skill Dash</h3>
 
-<!-- ======================= FEATURED PROJECTS ======================= -->
-## &#128640; Featured Projects
+<a href="https://portfolio-alpha-blue-20.vercel.app/#skills"><img width="100%" src="./assets/skill-dash.svg" alt="A cube jumping over my skills: React, Next.js, Node.js, Express, TypeScript, PostgreSQL, Drizzle, MongoDB, Python, RISC-V, Docker, Linux" /></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">My skills are the hurdles. <a href="https://portfolio-alpha-blue-20.vercel.app/#skills">Play the real game on my portfolio</a></p>
 
-### [SmartClinic](https://github.com/Abrarbut/Smart-Clinic)
-Clinic portal with dashboards for patients, doctors, receptionists and admins, plus doctor search and appointment booking.
+<br/>
 
-`React` `TypeScript` `Express` `PostgreSQL` `Drizzle`
+<h3 align="center">Contributions</h3>
 
-</td>
-<td width="50%" valign="top">
-
-### [Nexora](https://github.com/Abrarbut/Nexora)
-Multi-vendor marketplace with vendor applications, product and order management, reviews and Stripe checkout.
-
-`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Stripe`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [VaultX](https://github.com/Abrarbut/vaultx)
-Private space for documents, passwords, cards and notes. Passwords, secrets, card details and note text are stored encrypted.
-
-`React` `Supabase` `Tailwind`
-
-</td>
-<td width="50%" valign="top">
-
-### [Smart Power Load Controller](https://github.com/Abrarbut/Smart-Power-Load-Controller)
-RISC-V assembly program that reads a load value from switches and signals safe, alarm or shutdown.
-
-`RISC-V` `Assembly` `PlatformIO`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Netmirror](https://github.com/Abrarbut/netmirror)
-Front-end movie ticket booking site for an HCI course, with seat selection and dark and light modes.
-
-`HTML` `CSS` `JavaScript` `jQuery`
-
-</td>
-<td width="50%" valign="top">
-
-### [Animated Portfolio](https://github.com/Abrarbut/portfolio)
-My site, with an animated hero, 3D project cards and a playable Skill Dash game. [Open it](https://portfolio-alpha-blue-20.vercel.app/)
-
-`React` `Vite` `Canvas` `SVG`
-
-</td>
-</tr>
-</table>
-
-<p align="center"><i>Also exploring: AI Chess Engine (Minimax + Alpha-Beta Pruning, Python) &bull; C++/SDL game engine experiments</i></p>
-
-<!-- ======================= 3D CONTRIBUTION CALENDAR ======================= -->
-## &#127758; 3D Contribution Calendar
+<a href="#contributions"><img width="100%" src="./assets/calendar.svg" alt="My contributions over the last year as 3D blocks" /></a>
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-season-animate.svg" alt="3D contribution calendar" width="90%" />
-</p>
-
-<!-- ======================= ANIMATED ACTIVITY GRAPH ======================= -->
-## &#128200; Contribution Activity
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abrarbut&bg_color=0d1117&color=00f7ff&line=7a5cff&point=ffffff&area=true&hide_border=true&custom_title=Abrar's%20Contribution%20Graph" />
-</p>
-
-<!-- ======================= SNAKE ANIMATION ======================= -->
-<p align="center">
-  <picture>
+  <a href="#contributions"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abrarbut/Abrarbut/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abrarbut/Abrarbut/output/github-contribution-grid-snake.svg">
-    <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/Abrarbut/Abrarbut/output/github-contribution-grid-snake.svg">
-  </picture>
+    <img width="100%" src="https://raw.githubusercontent.com/Abrarbut/Abrarbut/output/github-contribution-grid-snake.svg" alt="A snake eating my contributions" />
+  </picture></a>
 </p>
 
-<!-- ======================= STATS ======================= -->
-## &#128202; GitHub Stats
+<a href="https://portfolio-alpha-blue-20.vercel.app/"><img width="100%" src="./assets/footer.svg" alt="Thanks for visiting" /></a>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Abrarbut&theme=tokyonight&hide_border=true&ring=00f7ff&fire=7a5cff&currStreakLabel=00f7ff" />
+  <a href="#contributions"><img src="https://komarev.com/ghpvc/?username=Abrarbut&label=profile%20views&color=b9a7f5&style=flat" alt="Profile views" /></a>
 </p>
-
-<!-- ======================= CURRENTLY LEARNING ======================= -->
-## &#127793; Currently Learning
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/System%20Design-FF6F00?style=for-the-badge" />
-</p>
-
-<!-- ======================= FOOTER ======================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4D8F,50:7A5CFF,100:00F7FF&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&animation=twinkling&fontAlignY=70" />
