@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write   # 🔥 VERY IMPORTANT (fixes exit 128)
@@ -18,8 +21,8 @@ jobs:
         with:
           github_user_name: Abrarbut
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#e58ab8&color_dots=#eeeaf8,#d5caf8,#b9a7f5,#9a84e6,#7c64cf
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#f3a9cf&color_dots=#2a2742,#5a4f8a,#8272c0,#b9a7f5,#ddd3ff
 
       - name: Deploy to output branch
         uses: peaceiris/actions-gh-pages@v4
