@@ -152,7 +152,7 @@ High-performance app powered by **Apache Kafka**.
 ## &#127758; 3D Contribution Calendar
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="90%" />
+  <img src="./profile-3d-contrib/profile-season-animate.svg" alt="3D contribution calendar" width="90%" />
 </p>
 
 <!-- ======================= ANIMATED ACTIVITY GRAPH ======================= -->
