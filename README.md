@@ -1,6 +1,6 @@
 <!-- ======================= ANIMATED HEADER ======================= -->
 <a href="https://github.com/Abrarbut">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7A5CFF,100:FF4D8F&height=220&section=header&text=Abrar%20Butt&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20Systems%20%E2%80%A2%20CS%20%40%20NUST&descAlignY=58&descSize=18" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7A5CFF,100:FF4D8F&height=220&section=header&text=Abrar%20Butt&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Web%20and%20Systems%20%E2%80%A2%20CS%20%40%20NUST&descAlignY=58&descSize=18" />
 </a>
 
 <!-- ======================= TYPING ANIMATION ======================= -->
@@ -74,73 +74,46 @@ mindset:     "Own a feature end-to-end — from commit to production."
 <tr>
 <td width="50%" valign="top">
 
-### &#127973; [Smart-Clinic](https://github.com/Abrarbut/Smart-Clinic) &nbsp;`Flagship`
-Multi-role healthcare portal built from scratch.
-- **4 role-based dashboards** (Patient / Doctor / Receptionist / Admin)
-- Server-enforced **RBAC** on every endpoint
-- **Session auth** with HTTP-only, SameSite cookies
-- PostgreSQL + **Drizzle ORM** migrations, npm monorepo
+### [SmartClinic](https://github.com/Abrarbut/Smart-Clinic)
+Clinic portal with dashboards for patients, doctors, receptionists and admins, plus doctor search and appointment booking.
 
-`React` `Node.js` `TypeScript` `PostgreSQL` `Express`
+`React` `TypeScript` `Express` `PostgreSQL` `Drizzle`
 
 </td>
 <td width="50%" valign="top">
 
-### &#128722; [Nexora](https://github.com/Abrarbut/Nexora)
-Scalable **multi-vendor eCommerce** marketplace for global sellers & buyers.
-- Vendor onboarding & catalog management
-- REST API design with typed models
-- Built for scale and clean separation of layers
+### [Nexora](https://github.com/Abrarbut/Nexora)
+Multi-vendor marketplace with vendor applications, product and order management, reviews and Stripe checkout.
 
-`TypeScript` `Node.js` `MongoDB` `React`
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Stripe`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### &#128274; [VaultX](https://github.com/Abrarbut/vaultx)
-Secure **personal document & information manager**.
-- Encrypted storage workflow
-- Secure-by-default design principles
-- Clean, accessible web UI
+### [VaultX](https://github.com/Abrarbut/vaultx)
+Private space for documents, passwords, cards and notes. Passwords, secrets, card details and note text are stored encrypted.
 
-`JavaScript` `Secure Design`
+`React` `Supabase` `Tailwind`
 
 </td>
 <td width="50%" valign="top">
 
-### &#9889; [Smart-Power-Load-Controller](https://github.com/Abrarbut/Smart-Power-Load-Controller)
-Real-time load monitoring on **RISC-V** architecture.
-- Low-level, real-time safety features
-- Efficient reliable monitoring
-- Bare-metal systems programming
+### [Smart Power Load Controller](https://github.com/Abrarbut/Smart-Power-Load-Controller)
+RISC-V assembly program that reads a load value from switches and signals safe, alarm or shutdown.
 
-`Assembly` `RISC-V` `Systems`
+`RISC-V` `Assembly` `PlatformIO`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### &#127916; [Netmirror](https://github.com/Abrarbut/netmirror)
-Interactive **cinema booking** platform (HCI project).
-- Interactive seat-selection grid
-- Real-time availability feedback
-- **WCAG** accessibility focus (~95% keyboard-operable)
+### [Netmirror](https://github.com/Abrarbut/netmirror)
+Front-end movie ticket booking site for an HCI course, with seat selection and dark and light modes.
 
-`HTML` `CSS` `Vanilla JS` `HCI`
-
-</td>
-<td width="50%" valign="top">
-
-### &#129302; [Event-Driven Weather App](https://github.com/Abrarbut/chatbot)
-High-performance app powered by **Apache Kafka**.
-- Real-time data streaming & processing
-- Event-driven architecture
-- Scalable ingestion pipeline
-
-`Kafka` `Node.js` `Streaming`
+`HTML` `CSS` `JavaScript` `jQuery`
 
 </td>
 </tr>
@@ -175,19 +148,7 @@ High-performance app powered by **Apache Kafka**.
 ## &#128202; GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Abrarbut&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&title_color=00f7ff&icon_color=7a5cff" />
-  <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abrarbut&layout=compact&theme=tokyonight&hide_border=true&title_color=00f7ff" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Abrarbut&theme=tokyonight&hide_border=true&ring=00f7ff&fire=7a5cff&currStreakLabel=00f7ff" />
-</p>
-
-<!-- ======================= TROPHIES (3D) ======================= -->
-## &#127942; Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Abrarbut&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
 </p>
 
 <!-- ======================= CURRENTLY LEARNING ======================= -->
